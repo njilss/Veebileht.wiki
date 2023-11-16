@@ -1,6 +1,6 @@
 # Welcome to the Tervis ja Heaolu wiki!
 
-file:///c%3A/Users/riika/OneDrive%20-%20Tartu%20%C3%9Clikool/Documents/sissejuhatus_erialasse/Veebileht/pealeht.html
+Veebilehe leiab siit: _ _ _ _ _
 
 ## Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Veebileht tutvustab tervise ja heaoluga seotud artikleid ja jagab nõuandeid, milline võiks välja näha tervislik eluviis. 
