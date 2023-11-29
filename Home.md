@@ -18,5 +18,5 @@ Annabel Aleksius
 |---|---|---|
 | Pealeht  | 1. kõrvalleht: toitumine  | 2. kõrvalleht: aktiivsus  |
 | tehniliste oskuste õpetamine ja rakendamine | githubi ja korraldusliku poole korras hoidmine  | ühise kujunduse koostamine  |
-|õigekiri|githubi viimane viimistlus-> töö esitamine|viimased illustreerivad täiendused (ühine .css fail kõikidele .html failidele)|
-||kodu.ut.ee leheküljele üles laadimine|javascript ?|
+|õigekiri|kodu.ut.ee leheküljele üles laadimine|viimased illustreerivad täiendused (ühine .css fail kõikidele .html failidele)|
+||githubi viimane viimistlus-> töö esitamine|javascript ?|
