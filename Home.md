@@ -27,4 +27,8 @@ viimased illustreerivad täiendused (ühine .css fail kõikidele .html failidele
 
 javascript ?
 
+githubi korrastamine -> töö esitamine
+
 kodu.ut.ee leheküljele üles laadimine
+
+githubi korrastamine -> töö esitamine
