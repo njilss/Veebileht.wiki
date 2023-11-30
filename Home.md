@@ -1,6 +1,7 @@
 # Welcome to the Tervis ja Heaolu wiki!
 
-Veebilehe leiab siit: _ _ _ _ _
+Veebilehe leiab siit: [Tervislik eluviis](https://kodu.ut.ee/~riika/Veebileht/pealeht.html)
+
 
 ## Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Veebileht tutvustab tervise ja heaoluga seotud artikleid ja jagab nõuandeid, milline võiks välja näha tervislik eluviis. 
