@@ -21,7 +21,7 @@ Mõnusat lugemist!
 |---|---|---|
 | Pealeht  | 1. kõrvalleht: toitumine  | 2. kõrvalleht: aktiivsus  |
 | tehniliste oskuste õpetamine ja rakendamine | githubi ja korraldusliku poole korras hoidmine  | ühise kujunduse koostamine  |
-|õigekiri|kodu.ut.ee leheküljele üles laadimine|viimased illustreerivad täiendused|
+|õigekirja kontrollimine|kodu.ut.ee leheküljele üles laadimine|viimased illustreerivad täiendused|
 ||githubi viimane viimistlus-> töö esitamine||
 
 Püsige tervislikud!
